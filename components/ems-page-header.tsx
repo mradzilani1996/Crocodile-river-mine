@@ -14,7 +14,7 @@ export default function EmsPageHeader({ active = "" }: Props) {
     <header className="ems-pagebar no-print">
       <a className="ems-pagebrand" href="/" aria-label="BlastControl EMS home">
         <img src="/images/blastcontrol-logo.svg" alt="BlastControl logo" />
-        <span><strong>BlastControl</strong><small>Centralised Explosives Management · MattGroup</small></span>
+        <span><strong>BlastControl</strong><small>Centralised Explosives Management · MattGroup</small><small><a href="mailto:info@mattgroup.co.za">info@mattgroup.co.za</a></small></span>
       </a>
       <nav className="ems-page-links" aria-label="Main navigation">
         {links.map(link => (
