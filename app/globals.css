@@ -30,7 +30,7 @@
 .notice{padding:11px 14px;margin-bottom:17px;border-radius:4px;font-size:11px}.success-notice{background:#e8f1e4;color:#3e6535}.error-notice{background:#f9e8e6;color:#963e36}.loading-line{font-size:10px;color:#748170;margin:-13px 0 14px}.table-footnote{font-size:10px;color:#849082;margin:14px 0 0}.app-footer{border-top:1px solid #e2e8df;text-align:center;color:#929b8f;font-size:8px;letter-spacing:1.2px;padding:23px 0;margin-top:15px}
 @media(max-width:1000px){.sidebar{width:220px}.content{padding:25px 22px 0}.app-top{padding:0 22px}.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.content-grid{grid-template-columns:1fr}}
 @media(max-width:650px){.app-shell{display:block}.sidebar{width:100%;min-height:0;padding:14px}.side-brand{padding-bottom:13px}.nav-caption{margin:13px 8px 7px}.sidebar>.nav-item{display:inline-flex;width:49%;padding:10px 7px}.side-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:12px;padding-top:10px}.user-chip{padding:0}.signout{width:auto}.app-top{height:auto;min-height:83px;padding:15px;gap:10px}.app-top h1{font-size:18px}.top-right{font-size:0}.refresh-btn{font-size:9px;margin:0}.content{padding:20px 13px 0}.stats-grid{gap:9px}.stat-card{padding:13px}.stat-card>strong{font-size:23px}.stat-card>strong.stat-text{font-size:13px}.welcome-row h2{font-size:18px}.data-card{padding:14px}.card-heading{align-items:flex-start}.role-pill{white-space:nowrap}}
-/* Crocodile River Mine corporate palette */
+/* BlastControl corporate palette */
 :root{--brand-green:#06451d;--brand-green-deep:#032d13;--brand-green-mid:#0b5a2a;--brand-gold:#f3c323;--brand-gold-soft:#fff4c2;--brand-paper:#f5f7f4;--brand-ink:#17251b}
 html,body{background:var(--brand-green-deep);color:#f7faf6}
 .shell{background:radial-gradient(ellipse at 50% 0%,#14542a 0%,#063719 48%,#032d13 100%)}
@@ -61,7 +61,7 @@ th{color:#637568}td{color:#46564a}td b{color:#193c24}
 .app-footer{border-color:#e0e8e0;color:#718174}
 @media(max-width:650px){.sidebar{background:linear-gradient(180deg,#06451d 0%,#032d13 100%)}.sidebar>.nav-item{border-radius:6px}.sidebar>.nav-item.active{background:#ffffff1c}.data-card,.stat-card{border-radius:8px}}
 /* Login page mine photograph */
-.login-shell{min-height:100vh;padding:0 clamp(22px,6vw,92px);background:linear-gradient(90deg,rgba(2,27,12,.88) 0%,rgba(3,39,17,.72) 48%,rgba(3,30,13,.58) 100%),url("https://www.eastplats.com/wp-content/uploads/2022/04/EPL-120410-0003-e1651233733733-2000x1080.jpg") center 45%/cover fixed!important;position:relative;isolation:isolate}
+.login-shell{min-height:100vh;padding:0 clamp(22px,6vw,92px);background:linear-gradient(90deg,rgba(2,27,12,.88) 0%,rgba(3,39,17,.72) 48%,rgba(3,30,13,.58) 100%),url("https://www.blastcontrol.com/wp-content/uploads/2022/04/EPL-120410-0003-e1651233733733-2000x1080.jpg") center 45%/cover fixed!important;position:relative;isolation:isolate}
 .login-shell .login-video{display:none!important}
 @media(max-width:650px){.login-shell{background-attachment:scroll!important}}
 /* Daily explosive order sheet */
@@ -238,8 +238,8 @@ td{font-size:12px;padding:15px 11px;line-height:1.45}
 }
 
 
-/* Restore the exact Eastplats mine background image requested */
-.login-shell{background-image:linear-gradient(90deg,rgba(2,27,12,.88) 0%,rgba(3,39,17,.72) 48%,rgba(3,30,13,.58) 100%),url("https://www.eastplats.com/wp-content/uploads/2022/04/EPL-120410-0003-e1651233738448.jpg")!important;background-position:center 45%!important;background-size:cover!important;background-repeat:no-repeat!important}
+/* Restore the exact BlastControl mine background image requested */
+.login-shell{background-image:linear-gradient(90deg,rgba(2,27,12,.88) 0%,rgba(3,39,17,.72) 48%,rgba(3,30,13,.58) 100%),url("https://www.blastcontrol.com/wp-content/uploads/2022/04/EPL-120410-0003-e1651233738448.jpg")!important;background-position:center 45%!important;background-size:cover!important;background-repeat:no-repeat!important}
 @media(max-width:650px){.login-shell{background-attachment:scroll!important}}
 
 
@@ -420,7 +420,7 @@ td{font-size:12px;padding:15px 11px;line-height:1.45}
 }
 
 
-/* Larger official Eastplats logo and clearer EMS title */
+/* Larger official BlastControl logo and clearer EMS title */
 .login-shell .brand{gap:18px}
 .login-shell .brand-logo{width:270px;height:88px;flex:0 0 270px;object-fit:contain;object-position:left center}
 .login-shell .brand strong{font-size:16px;line-height:1.4;letter-spacing:1.5px}
@@ -443,7 +443,7 @@ td{font-size:12px;padding:15px 11px;line-height:1.45}
 }
 
 
-/* Final logo visibility fix: use the official Eastplats SVG at a readable size */
+/* Final logo visibility fix: use the official BlastControl SVG at a readable size */
 .login-shell .topbar{min-height:112px;height:auto;padding:12px 0;overflow:visible}
 .login-shell .brand{display:flex;align-items:center;gap:22px;min-width:0}
 .login-shell .brand-logo{
@@ -494,13 +494,13 @@ td{font-size:12px;padding:15px 11px;line-height:1.45}
  .app-shell .sidebar .side-brand span{font-size:8px!important}
 }
 
-/* Restore the uploaded Eastplats logo at a readable size on all screens. */
+/* Restore the uploaded BlastControl logo at a readable size on all screens. */
 .login-shell .brand-logo{width:280px;height:88px;flex:0 0 280px;object-fit:contain;object-position:left center;padding:0!important}
 .app-shell .sidebar .side-brand .side-logo{width:150px;height:72px;flex:0 0 150px;max-width:48%;object-fit:contain;object-position:center;padding:0}
 @media(max-width:650px){.login-shell .brand-logo{width:170px!important;height:58px!important;flex:0 0 170px!important}.app-shell .sidebar .side-brand .side-logo{width:128px!important;height:62px!important;flex:0 0 128px!important;max-width:44vw}}
 
 
-/* Unified official Eastplats logo treatment on login and dashboard */
+/* Unified official BlastControl logo treatment on login and dashboard */
 .login-shell .brand-logo{
   display:block!important;width:270px!important;height:86px!important;
   flex:0 0 270px!important;max-width:40vw!important;min-width:0!important;
@@ -566,3 +566,14 @@ td{font-size:12px;padding:15px 11px;line-height:1.45}
 .dashboard-action.primary .dashboard-action-icon{background:#ffffff20;color:#fff}
 @media(max-width:1000px){.dashboard-actions-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.dashboard-actions{padding:14px}.dashboard-actions-grid{grid-template-columns:1fr;gap:8px}.dashboard-action{min-height:68px;padding:11px}.dashboard-action b{font-size:12px}.dashboard-action small{font-size:10px}}
+
+
+/* BlastControl / MattGroup brand refresh */
+:root{--brand-green:#102b49;--brand-green-deep:#071a31;--brand-green-mid:#1d456d;--brand-gold:#d7a22d;--brand-gold-soft:#fff2cf;--brand-paper:#f5f7fa;--brand-ink:#17283b}
+.login-shell{background:radial-gradient(ellipse at 70% 5%,#244d74 0%,#102b49 45%,#071a31 100%)!important}
+.login-shell .brand-logo,.app-shell .sidebar .side-brand .side-logo{background:#fff!important;object-fit:contain!important;border:1px solid #d7a22d!important;border-radius:8px!important;padding:6px!important}
+.login-shell .brand-logo{width:340px!important;height:100px!important;max-width:42vw!important}
+.app-shell .sidebar{background:linear-gradient(180deg,#102b49 0%,#071a31 100%)!important}
+.app-shell .app-top h1,.app-shell .welcome-row h2,.app-shell .card-heading h3{color:#102b49}
+.app-shell .nav-item.active{box-shadow:inset 3px 0 #d7a22d}
+@media(max-width:650px){.login-shell .brand-logo{width:170px!important;height:60px!important}}
