@@ -17,8 +17,8 @@ type PurchaseApproval = { id:string; order_id:string; approval_stage:string; dec
 type PurchaseDelivery = { id:string; delivery_number:number; order_id:string; supplier_delivery_note:string; received_date:string; received_by:string; received_by_name:string; notes:string|null; created_at:string };
 type PurchaseDeliveryItem = { id:string; delivery_id:string; order_item_id:string; quantity_received:number; notes:string|null };
 
-function EastplatsLogo({ className }: { className: string }) {
-  return <img className={className} src="/images/eastplats-reference-logo.png" alt="Eastplats Barplats Mines logo" />;
+function BlastControlLogo({ className }: { className: string }) {
+  return <img className={className} src="/images/blastcontrol-logo.svg" alt="BlastControl logo" />;
 }
 
 export default function Home() {
@@ -117,7 +117,7 @@ export default function Home() {
     if (profileError) { setError("Your account is signed in, but the EMS profile could not be loaded. Contact the administrator."); return; }
     if (!data || !data.is_active) {
       await supabase.auth.signOut(); setUser(null); setProfile(null);
-      setError("This account does not have an active Crocodile River Mine EMS profile."); return;
+      setError("This account does not have an active BlastControl EMS profile."); return;
     }
     setProfile(data as Profile);
   }
@@ -615,11 +615,11 @@ export default function Home() {
     && (!ledgerTo || t.transaction_date.slice(0,10) <= ledgerTo))
     .reverse();
 
-  if (authChecking) return <main className="shell login-shell"><div className="hero"><div className="eyebrow">CROCODILE RIVER MINE</div><h1>Explosives <em>Management</em></h1><p className="intro">Checking your secure EMS session…</p></div></main>;
+  if (authChecking) return <main className="shell login-shell"><div className="hero"><div className="eyebrow">BLASTCONTROL</div><h1>Blast<em>Control</em></h1><p className="intro">Checking your secure EMS session…</p></div></main>;
 
   if (resetMode || !user || !profile) return (
     <main className="shell login-shell">
-      <header className="topbar"><div className="brand"><EastplatsLogo className="brand-logo" /><div><strong>CROCODILE RIVER MINE</strong><span>EXPLOSIVES MANAGEMENT SYSTEM</span></div></div><div className="secure">SECURE ACCESS</div></header>
+      <header className="topbar"><div className="brand"><BlastControlLogo className="brand-logo" /><div><strong>BLASTCONTROL</strong><span>CENTRALISED CENTRALISED EXPLOSIVES MANAGEMENT</span></div></div><div className="secure">SECURE ACCESS</div></header>
       <section className="hero">
         <div className="eyebrow">CONTROLLED INVENTORY · TRACEABLE APPROVALS</div>
         <h1>Explosives <em>Management</em></h1>
@@ -648,15 +648,15 @@ export default function Home() {
           <small>AUTHORISED PERSONNEL ONLY · ALL ACCESS IS LOGGED</small>
         </div>
       </section>
-      <div className="features"><article><b>01 / CONTROL</b><h3>Central magazine records</h3><p>Maintain one accountable system record for the mine's magazine.</p></article><article><b>02 / ACCOUNTABILITY</b><h3>Role-based access</h3><p>System access is limited according to each approved user profile.</p></article><article><b>03 / TRACEABILITY</b><h3>Auditable records</h3><p>Maintain a clear record of authorised system activity and approvals.</p></article></div>
-      <footer>CROCODILE RIVER MINE · EXPLOSIVES MANAGEMENT SYSTEM<br /><span style={{display:"block",marginTop:8,fontWeight:600,letterSpacing:".04em"}}>Product of Matt Tech Solutions (Pty) Ltd · 2026</span></footer>
+      <div className="features"><article><b>01 / CONTROL</b><h3>Central magazine records</h3><p>Maintain one accountable system record for the magazine.</p></article><article><b>02 / ACCOUNTABILITY</b><h3>Role-based access</h3><p>System access is limited according to each approved user profile.</p></article><article><b>03 / TRACEABILITY</b><h3>Auditable records</h3><p>Maintain a clear record of authorised system activity and approvals.</p></article></div>
+      <footer>BLASTCONTROL · EXPLOSIVES MANAGEMENT SYSTEM<br /><span style={{display:"block",marginTop:8,fontWeight:600,letterSpacing:".04em"}}>A Product of MattGroup (Pty) Ltd · 2026</span></footer>
     </main>
   );
 
   return (
     <main className="app-shell">
       <aside className={`sidebar${mobileMenuOpen ? " mobile-menu-open" : ""}`}>
-        <div className="side-brand"><EastplatsLogo className="side-logo" /><div><strong>CROCODILE RIVER MINE</strong><span>EXPLOSIVES MANAGEMENT</span></div></div>
+        <div className="side-brand"><BlastControlLogo className="side-logo" /><div><strong>BLASTCONTROL</strong><span>EXPLOSIVES MANAGEMENT</span></div></div>
         <button type="button" className="mobile-nav-toggle" aria-expanded={mobileMenuOpen} onClick={() => setMobileMenuOpen(open => !open)}>{mobileMenuOpen ? "✕ Close menu" : "☰ Menu"} <span>{mobileMenuOpen ? "Hide navigation" : "Open navigation"}</span></button>
         <div className="nav-caption">MAIN MENU</div>
         <button className={section === "overview" ? "nav-item active" : "nav-item"} onClick={() => setSection("overview")}>▤ <span>Home</span></button>
@@ -686,7 +686,7 @@ export default function Home() {
         </div>
       </aside>
       <section className="main-area">
-        <header className="app-top"><div><span className="crumb">CROCODILE RIVER MINE / EMS</span><h1>{section === "overview" ? "Overview" : section === "products" ? "Explosives inventory" : section === "people" ? "User access" : section === "magazine" ? "Magazine management" : section === "daily-orders" ? "Daily explosive order sheet" : section === "control-book" ? "Explosives control book" : section === "ordering" ? "Explosives & accessories ordering" : section === "deliveries" ? "Supplier delivery receiving" : "Stock records"}</h1></div><div className="top-right"><span className="status-dot"></span> System online <button onClick={loadDashboard} className="refresh-btn">↻ Refresh</button></div></header>
+        <header className="app-top"><div><span className="crumb">BLASTCONTROL / EMS</span><h1>{section === "overview" ? "Overview" : section === "products" ? "Explosives inventory" : section === "people" ? "User access" : section === "magazine" ? "Magazine management" : section === "daily-orders" ? "Daily explosive order sheet" : section === "control-book" ? "Explosives control book" : section === "ordering" ? "Explosives & accessories ordering" : section === "deliveries" ? "Supplier delivery receiving" : "Stock records"}</h1></div><div className="top-right"><span className="status-dot"></span> System online <button onClick={loadDashboard} className="refresh-btn">↻ Refresh</button></div></header>
         <div className="content">
           {notice && <div className="notice success-notice">{notice}</div>}
           {error && <div className="notice error-notice">{error}</div>}
@@ -966,7 +966,7 @@ export default function Home() {
             </section>
           </section>}
           {section === "transactions" && <section className="data-card wide-card"><div className="card-heading"><div><h3>Stock transaction records</h3><p>Recorded receipts, issues, returns and adjustments. This view is read-only.</p></div><span className="role-pill">Latest 8 records</span></div>{transactions.length ? <div className="table-wrap"><table><thead><tr><th>REFERENCE</th><th>TYPE</th><th>DATE</th><th>QUANTITY</th><th>STATUS</th></tr></thead><tbody>{transactions.map(t=><tr key={t.id}><td>EMS-{t.transaction_number}</td><td className="capitalize">{t.transaction_type}</td><td>{new Date(t.transaction_date).toLocaleString("en-ZA")}</td><td>{t.quantity}</td><td><span className={"state "+t.status}>{t.status.replaceAll("_"," ")}</span></td></tr>)}</tbody></table></div> : <div className="empty-state">No stock transaction records are available yet.</div>}</section>}
-          <footer className="app-footer">CROCODILE RIVER MINE · EXPLOSIVES MANAGEMENT SYSTEM · AUTHORISED ACCESS ONLY</footer>
+          <footer className="app-footer">BLASTCONTROL · EXPLOSIVES MANAGEMENT SYSTEM · AUTHORISED ACCESS ONLY</footer>
         </div>
       </section>
     </main>
