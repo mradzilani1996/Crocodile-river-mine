@@ -122,13 +122,13 @@ export default function CompliancePage() {
   }
 
   if (!supabase) return <main style={{padding:32}}>EMS database settings are not configured.</main>;
-  if (!user || !profile) return <main style={{padding:32,maxWidth:650,margin:"auto"}}><h1>Crocodile River Mine EMS</h1><p>Sign in through the main EMS dashboard first, then open the Compliance & Incident Register.</p><a href="/">Return to EMS login</a></main>;
+  if (!user || !profile) return <main style={{padding:32,maxWidth:650,margin:"auto"}}><h1>BlastControl EMS</h1><p>Sign in through the main EMS dashboard first, then open the Compliance & Incident Register.</p><a href="/">Return to EMS login</a></main>;
 
   return <main className="ems-page" style={{minHeight:"100vh",background:"#f4f6f8",padding:24,color:"#17212b"}}>
     <EmsPageHeader active="safety"/><div style={{maxWidth:1240,margin:"0 auto"}}>
       <header style={{display:"flex",justifyContent:"space-between",alignItems:"center",gap:16,flexWrap:"wrap",marginBottom:22}}>
-        <div><a href="/" style={{color:"#315a75",textDecoration:"none",fontWeight:700}}>← EMS Dashboard</a><h1 style={{margin:"10px 0 4px",fontSize:30}}>Compliance & Incident Register</h1><p style={{margin:0,color:"#667085"}}>Crocodile River Mine · Signed in as {profile.full_name} · {role.replaceAll("_"," ")}</p></div>
-        <img src="/images/eastplats-reference-logo.png" alt="Eastplats Barplats Mines logo" style={{width:160,maxHeight:70,objectFit:"contain"}} />
+        <div><a href="/" style={{color:"#315a75",textDecoration:"none",fontWeight:700}}>← EMS Dashboard</a><h1 style={{margin:"10px 0 4px",fontSize:30}}>Compliance & Incident Register</h1><p style={{margin:0,color:"#667085"}}>BlastControl · Signed in as {profile.full_name} · {role.replaceAll("_"," ")}</p></div>
+        <img src="/images/blastcontrol-logo.svg" alt="BlastControl logo" style={{width:160,maxHeight:70,objectFit:"contain"}} />
       </header>
       {error && <p role="alert" style={{background:"#fff0f0",color:"#9b2424",padding:12,borderRadius:8}}>{error}</p>}
       {message && <p style={{background:"#eaf6ef",color:"#17633a",padding:12,borderRadius:8}}>{message}</p>}
@@ -172,7 +172,7 @@ export default function CompliancePage() {
         </form>:<p>Only administrators and management can maintain controlled documents.</p>}</section>
         <section style={cardStyle}><h2 style={{marginTop:0}}>Document register</h2>{documents.length===0?<p>No controlled documents have been registered.</p>:<div style={{overflowX:"auto"}}><table style={{width:"100%",borderCollapse:"collapse",textAlign:"left"}}><thead><tr>{["Document no.","Title","Type","Effective","Review","Status","File"].map(x=><th key={x} style={{padding:10,borderBottom:"1px solid #dce2e8"}}>{x}</th>)}</tr></thead><tbody>{documents.map(d=><tr key={d.id}><td style={{padding:10,borderBottom:"1px solid #edf0f3"}}>{d.document_number}</td><td style={{padding:10,borderBottom:"1px solid #edf0f3"}}>{d.title}</td><td style={{padding:10,borderBottom:"1px solid #edf0f3"}}>{d.document_type}</td><td style={{padding:10,borderBottom:"1px solid #edf0f3"}}>{d.effective_date||"—"}</td><td style={{padding:10,borderBottom:"1px solid #edf0f3"}}>{d.review_date||"—"}</td><td style={{padding:10,borderBottom:"1px solid #edf0f3"}}>{d.status}</td><td style={{padding:10,borderBottom:"1px solid #edf0f3"}}><button type="button" style={{...buttonStyle,padding:"7px 11px"}} onClick={()=>openDocument(d)}>{d.storage_path?"Open uploaded file":"Open source link"}</button></td></tr>)}</tbody></table></div>}</section>
       </>}
-      <footer style={{color:"#667085",fontSize:12,padding:"12px 2px"}}>CROCODILE RIVER MINE · EMS · AUTHORISED ACCESS ONLY · All changes are subject to database role permissions.</footer>
+      <footer style={{color:"#667085",fontSize:12,padding:"12px 2px"}}>BLASTCONTROL · EMS · AUTHORISED ACCESS ONLY · All changes are subject to database role permissions.</footer>
     </div>
   </main>;
 }
