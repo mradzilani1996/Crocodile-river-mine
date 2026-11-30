@@ -12,9 +12,9 @@ const links = [
 export default function EmsPageHeader({ active = "" }: Props) {
   return (
     <header className="ems-pagebar no-print">
-      <a className="ems-pagebrand" href="/" aria-label="Crocodile River Mine EMS home">
-        <img src="/images/eastplats-reference-logo.png" alt="Eastplats Barplats Mines logo" />
-        <span><strong>Crocodile River Mine</strong><small>Explosives Management System</small></span>
+      <a className="ems-pagebrand" href="/" aria-label="BlastControl EMS home">
+        <img src="/images/blastcontrol-logo.svg" alt="BlastControl logo" />
+        <span><strong>BlastControl</strong><small>Explosives Management System</small></span>
       </a>
       <nav className="ems-page-links" aria-label="Main navigation">
         {links.map(link => (
