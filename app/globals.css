@@ -61,7 +61,7 @@ th{color:#637568}td{color:#46564a}td b{color:#193c24}
 .app-footer{border-color:#e0e8e0;color:#718174}
 @media(max-width:650px){.sidebar{background:linear-gradient(180deg,#06451d 0%,#032d13 100%)}.sidebar>.nav-item{border-radius:6px}.sidebar>.nav-item.active{background:#ffffff1c}.data-card,.stat-card{border-radius:8px}}
 /* Login page mine photograph */
-.login-shell{min-height:100vh;padding:0 clamp(22px,6vw,92px);background:linear-gradient(90deg,rgba(2,27,12,.88) 0%,rgba(3,39,17,.72) 48%,rgba(3,30,13,.58) 100%),url("https://www.blastcontrol.com/wp-content/uploads/2022/04/EPL-120410-0003-e1651233733733-2000x1080.jpg") center 45%/cover fixed!important;position:relative;isolation:isolate}
+.login-shell{min-height:100vh;padding:0 clamp(22px,6vw,92px);background:linear-gradient(90deg,rgba(2,27,12,.88) 0%,rgba(3,39,17,.72) 48%,rgba(3,30,13,.58) 100%),none center 45%/cover fixed!important;position:relative;isolation:isolate}
 .login-shell .login-video{display:none!important}
 @media(max-width:650px){.login-shell{background-attachment:scroll!important}}
 /* Daily explosive order sheet */
@@ -238,8 +238,8 @@ td{font-size:12px;padding:15px 11px;line-height:1.45}
 }
 
 
-/* Restore the exact BlastControl mine background image requested */
-.login-shell{background-image:linear-gradient(90deg,rgba(2,27,12,.88) 0%,rgba(3,39,17,.72) 48%,rgba(3,30,13,.58) 100%),url("https://www.blastcontrol.com/wp-content/uploads/2022/04/EPL-120410-0003-e1651233738448.jpg")!important;background-position:center 45%!important;background-size:cover!important;background-repeat:no-repeat!important}
+/* Restore the BlastControl login background requested */
+.login-shell{background-image:linear-gradient(90deg,rgba(2,27,12,.88) 0%,rgba(3,39,17,.72) 48%,rgba(3,30,13,.58) 100%),none!important;background-position:center 45%!important;background-size:cover!important;background-repeat:no-repeat!important}
 @media(max-width:650px){.login-shell{background-attachment:scroll!important}}
 
 
