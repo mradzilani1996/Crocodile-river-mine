@@ -18,7 +18,7 @@ type PurchaseDelivery = { id:string; delivery_number:number; order_id:string; su
 type PurchaseDeliveryItem = { id:string; delivery_id:string; order_item_id:string; quantity_received:number; notes:string|null };
 
 function BlastControlLogo({ className }: { className: string }) {
-  return <img className={className} src="/images/blastcontrol-logo.svg" alt="BlastControl logo" />;
+  return <img className={className} src="/BlastControl%20Mining%20Management%20Logo.png" alt="BlastControl logo" />;
 }
 
 export default function Home() {
