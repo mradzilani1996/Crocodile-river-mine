@@ -619,7 +619,7 @@ export default function Home() {
 
   if (resetMode || !user || !profile) return (
     <main className="shell login-shell">
-      <header className="topbar"><div className="brand"><BlastControlLogo className="brand-logo" /><div><strong>BLASTCONTROL</strong><span>CENTRALISED CENTRALISED EXPLOSIVES MANAGEMENT</span></div></div><div className="secure">SECURE ACCESS</div></header>
+      <header className="topbar"><div className="brand"><BlastControlLogo className="brand-logo" /><div><strong>BLASTCONTROL</strong><span>CENTRALISED EXPLOSIVES MANAGEMENT</span></div></div><div className="secure">SECURE ACCESS</div></header>
       <section className="hero">
         <div className="eyebrow">CONTROLLED INVENTORY · TRACEABLE APPROVALS</div>
         <h1>Explosives <em>Management</em></h1>
@@ -966,7 +966,7 @@ export default function Home() {
             </section>
           </section>}
           {section === "transactions" && <section className="data-card wide-card"><div className="card-heading"><div><h3>Stock transaction records</h3><p>Recorded receipts, issues, returns and adjustments. This view is read-only.</p></div><span className="role-pill">Latest 8 records</span></div>{transactions.length ? <div className="table-wrap"><table><thead><tr><th>REFERENCE</th><th>TYPE</th><th>DATE</th><th>QUANTITY</th><th>STATUS</th></tr></thead><tbody>{transactions.map(t=><tr key={t.id}><td>EMS-{t.transaction_number}</td><td className="capitalize">{t.transaction_type}</td><td>{new Date(t.transaction_date).toLocaleString("en-ZA")}</td><td>{t.quantity}</td><td><span className={"state "+t.status}>{t.status.replaceAll("_"," ")}</span></td></tr>)}</tbody></table></div> : <div className="empty-state">No stock transaction records are available yet.</div>}</section>}
-          <footer className="app-footer">BLASTCONTROL · EXPLOSIVES MANAGEMENT SYSTEM · AUTHORISED ACCESS ONLY</footer>
+          <footer className="app-footer">BLASTCONTROL · CENTRALISED EXPLOSIVES MANAGEMENT · A PRODUCT OF MATTGROUP (PTY) LTD · AUTHORISED ACCESS ONLY</footer>
         </div>
       </section>
     </main>
