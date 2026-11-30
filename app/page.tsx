@@ -649,7 +649,7 @@ export default function Home() {
         </div>
       </section>
       <div className="features"><article><b>01 / CONTROL</b><h3>Central magazine records</h3><p>Maintain one accountable system record for the magazine.</p></article><article><b>02 / ACCOUNTABILITY</b><h3>Role-based access</h3><p>System access is limited according to each approved user profile.</p></article><article><b>03 / TRACEABILITY</b><h3>Auditable records</h3><p>Maintain a clear record of authorised system activity and approvals.</p></article></div>
-      <footer>BLASTCONTROL · EXPLOSIVES MANAGEMENT SYSTEM<br /><span style={{display:"block",marginTop:8,fontWeight:600,letterSpacing:".04em"}}>A Product of MattGroup (Pty) Ltd · 2026</span></footer>
+      <footer>BLASTCONTROL · CENTRALISED EXPLOSIVES MANAGEMENT<br /><span style={{display:"block",marginTop:8,fontWeight:600,letterSpacing:".04em"}}>A Product of MattGroup (Pty) Ltd · 2026</span><a href="mailto:info@mattgroup.co.za" style={{display:"inline-block",marginTop:9,color:"#d7a22d",fontWeight:700,letterSpacing:".08em",textDecoration:"none"}}>info@mattgroup.co.za</a></footer>
     </main>
   );
 
@@ -966,7 +966,7 @@ export default function Home() {
             </section>
           </section>}
           {section === "transactions" && <section className="data-card wide-card"><div className="card-heading"><div><h3>Stock transaction records</h3><p>Recorded receipts, issues, returns and adjustments. This view is read-only.</p></div><span className="role-pill">Latest 8 records</span></div>{transactions.length ? <div className="table-wrap"><table><thead><tr><th>REFERENCE</th><th>TYPE</th><th>DATE</th><th>QUANTITY</th><th>STATUS</th></tr></thead><tbody>{transactions.map(t=><tr key={t.id}><td>EMS-{t.transaction_number}</td><td className="capitalize">{t.transaction_type}</td><td>{new Date(t.transaction_date).toLocaleString("en-ZA")}</td><td>{t.quantity}</td><td><span className={"state "+t.status}>{t.status.replaceAll("_"," ")}</span></td></tr>)}</tbody></table></div> : <div className="empty-state">No stock transaction records are available yet.</div>}</section>}
-          <footer className="app-footer">BLASTCONTROL · CENTRALISED EXPLOSIVES MANAGEMENT · A PRODUCT OF MATTGROUP (PTY) LTD · AUTHORISED ACCESS ONLY</footer>
+          <footer className="app-footer">BLASTCONTROL · CENTRALISED EXPLOSIVES MANAGEMENT · A PRODUCT OF MATTGROUP (PTY) LTD · AUTHORISED ACCESS ONLY<br /><a href="mailto:info@mattgroup.co.za" style={{display:"inline-block",marginTop:8,color:"#b8871e",fontWeight:700,textDecoration:"none"}}>info@mattgroup.co.za</a></footer>
         </div>
       </section>
     </main>
